@@ -1,4 +1,4 @@
-# Add Functional Requirements 
+# Functional Requirements 
 
 ID | REQUIREMENT | PRIORITY | COMMENT
 --- | --- | --- | ---
